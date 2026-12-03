@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following 
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("ConsoleApplication1(اعداد 1 تا 100 for)")]
+[assembly: AssemblyTitle("ConsoleApplication16 از کوچک به بزرگ")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("ConsoleApplication1(اعداد 1 تا 100 for)")]
+[assembly: AssemblyProduct("ConsoleApplication16 از کوچک به بزرگ")]
 [assembly: AssemblyCopyright("Copyright ©  2022")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("c2c11a83-1aff-42b2-8d1c-347887baa40f")]
+[assembly: Guid("6a47238c-3d15-40c4-a875-a7cd07d304a0")]
 
 // Version information for an assembly consists of the following four values:
 //
